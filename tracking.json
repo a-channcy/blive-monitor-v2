@@ -146,15 +146,15 @@
   "bilibili_16405": {
     "last_live": "2026-11-27 19:50:19",
     "live_start": "2026-11-29 20:10:24",
-    "live_duration": "1h4min",
+    "live_duration": "1h9min",
     "last_duration": "3h15min",
     "live_duration_uncertain": false,
-    "live_last_seen": "2026-11-29 21:15:20",
+    "live_last_seen": "2026-11-29 21:20:20",
     "duration_session": {
       "start": "2026-11-29 20:10:24",
-      "last_seen": "2026-11-29 21:15:20",
+      "last_seen": "2026-11-29 21:20:20",
       "ended": false,
-      "seconds": 3896
+      "seconds": 4196
     }
   },
   "bilibili_23329385": {
@@ -228,14 +228,14 @@
     "last_live": "2026-11-25 20:05:17",
     "live_start": "2026-11-29 20:05:16",
     "last_duration": "",
-    "live_duration": "1h10min",
+    "live_duration": "1h15min",
     "live_duration_uncertain": false,
-    "live_last_seen": "2026-11-29 21:15:20",
+    "live_last_seen": "2026-11-29 21:20:20",
     "duration_session": {
       "start": "2026-11-29 20:05:16",
-      "last_seen": "2026-11-29 21:15:20",
+      "last_seen": "2026-11-29 21:20:20",
       "ended": false,
-      "seconds": 4204
+      "seconds": 4504
     }
   },
   "bilibili_48743": {
