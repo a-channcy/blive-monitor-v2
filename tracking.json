@@ -194,15 +194,15 @@
   "bilibili_25128442": {
     "last_live": "2026-12-08 19:05:16",
     "live_start": "2026-12-10 19:05:17",
-    "live_duration": "5min",
+    "live_duration": "10min",
     "last_duration": "55min",
     "live_duration_uncertain": false,
-    "live_last_seen": "2026-12-10 19:10:26",
+    "live_last_seen": "2026-12-10 19:15:23",
     "duration_session": {
       "start": "2026-12-10 19:05:17",
-      "last_seen": "2026-12-10 19:10:26",
+      "last_seen": "2026-12-10 19:15:23",
       "ended": false,
-      "seconds": 309
+      "seconds": 606
     }
   },
   "bilibili_1616": {
