@@ -230,10 +230,10 @@
     "last_duration": "44min",
     "live_duration": "",
     "live_duration_uncertain": true,
-    "live_last_seen": "2026-12-21 01:50:21",
+    "live_last_seen": "2026-12-21 01:55:26",
     "duration_session": {
       "start": "2026-12-20 20:05:17",
-      "last_seen": "2026-12-21 01:50:21",
+      "last_seen": "2026-12-21 01:55:26",
       "ended": false,
       "seconds": null
     }
