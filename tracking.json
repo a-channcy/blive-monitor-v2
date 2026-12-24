@@ -214,14 +214,14 @@
     "live_start": "2026-12-24 08:15:22",
     "sec_uid": "MS4wLjABAAAAwyP7d4n3256RPrr1SEDMQZeH8K2Ga12mIO1pnT1S30A",
     "last_duration": "59min",
-    "live_duration": "1h9min",
+    "live_duration": "1h15min",
     "live_duration_uncertain": false,
-    "live_last_seen": "2026-12-24 09:25:20",
+    "live_last_seen": "2026-12-24 09:30:39",
     "duration_session": {
       "start": "2026-12-24 08:15:22",
-      "last_seen": "2026-12-24 09:25:20",
+      "last_seen": "2026-12-24 09:30:39",
       "ended": false,
-      "seconds": 4198
+      "seconds": 4517
     }
   },
   "bilibili_11163068": {
