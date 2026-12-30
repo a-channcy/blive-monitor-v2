@@ -228,14 +228,14 @@
     "last_live": "2026-12-27 20:35:20",
     "live_start": "2026-12-30 20:45:24",
     "last_duration": "5h30min",
-    "live_duration": "2h30min",
+    "live_duration": "2h34min",
     "live_duration_uncertain": false,
-    "live_last_seen": "2026-12-30 23:15:26",
+    "live_last_seen": "2026-12-30 23:20:22",
     "duration_session": {
       "start": "2026-12-30 20:45:24",
-      "last_seen": "2026-12-30 23:15:26",
+      "last_seen": "2026-12-30 23:20:22",
       "ended": false,
-      "seconds": 9002
+      "seconds": 9298
     }
   },
   "bilibili_48743": {
